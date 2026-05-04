@@ -1,0 +1,16 @@
+{
+  "name": "retell-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "retell-client-js-sdk": "^2.0.7",
+    "retell-sdk": "^5.18.0"
+  }
+}
